@@ -21,10 +21,6 @@ I missed Vue-style single-file components in React. So naturally, I built a comp
 
 Stars are appreciated. So are bug reports.
 
-### [Altered TCG](https://github.com/GeoffreyCasaubon/altered-tcg)
-
-A Vue 3 component and framework-agnostic renderer for Altered trading cards, built for the fun of it.
-
 ## What I work with
 
 `TypeScript` · `Vue / Nuxt` · `React` · `Node.js` · `GraphQL`
