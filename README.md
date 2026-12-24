@@ -1,32 +1,41 @@
 # Hi, I'm Geoffrey 👋
 
-**Front-end engineer · Web architect · Engineering manager**  
-Toronto, Canada 🇨🇦
+**Making frontend development a little less painful since 2011.**
 
-I've spent 15 years building and modernizing large-scale web platforms. At Louis Vuitton (via Valtech), I've led 18 engineers across 8 squads on a large Nuxt e-commerce platform, working across architecture, people and code.
+Frontend architecture, developer experience and engineering leadership. Based in Toronto 🇨🇦, with 15 years of building and modernizing web platforms.
 
-I care about developer experience, performance, accessibility and keeping complex systems maintainable.
+I like making complicated things simple, especially for the people who have to maintain them.
 
-## Things I've built
+## Currently building
 
-### [RSFC — React Single File Components](https://github.com/GeoffreyCasaubon/react-sfc)
+### [RSFC · React Single File Components](https://github.com/GeoffreyCasaubon/react-sfc)
 
 I missed Vue-style single-file components in React. So naturally, I built a compiler instead of starting another framework debate.
 
-- TypeScript, JSX and styles in a single `.rsfc` file
-- Scoped CSS, CSS Modules and support for Vite and Next.js
-- TypeScript tooling, VS Code integration, Prettier and Oxlint
+Meet `Counter.rsfc`:
 
-[Documentation](https://geoffreycasaubon.github.io/react-sfc/) · [Latest release](https://github.com/GeoffreyCasaubon/react-sfc/releases/latest) · [Issues](https://github.com/GeoffreyCasaubon/react-sfc/issues)
+```html
+<script setup lang="ts">
+import { useState } from 'react'
 
-Stars are appreciated. So are bug reports.
+const [count, setCount] = useState(0)
+</script>
 
-## What I work with
+<template>
+  <button className={styles.button} onClick={() => setCount(count + 1)}>
+    Count: {count}
+  </button>
+</template>
 
-`TypeScript` · `Vue / Nuxt` · `React` · `Node.js` · `GraphQL`
+<style module>
+.button { padding: 1rem; border-radius: 8px; }
+</style>
+```
 
-Web architecture, migrations and developer tooling keep me busy. I'm also interested in AI-assisted engineering: delegate the keyboard, not the thinking.
+React hooks, JSX, TypeScript and CSS in one file. Works with Vite and Next.js.
 
-## Let's connect
+[Read the docs](https://geoffreycasaubon.github.io/react-sfc/) · [Latest release](https://github.com/GeoffreyCasaubon/react-sfc/releases/latest) · [Star it, break it, report it](https://github.com/GeoffreyCasaubon/react-sfc/issues)
 
-[Website & writing](https://gcasau.dev/) · [LinkedIn](https://www.linkedin.com/in/geoffrey-casaubon/)
+---
+
+[Website](https://gcasau.dev/) · [LinkedIn](https://www.linkedin.com/in/geoffrey-casaubon/)
